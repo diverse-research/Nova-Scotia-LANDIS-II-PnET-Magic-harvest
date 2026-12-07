@@ -1,0 +1,1 @@
+# Nova-Scotia-LANDIS-II-PnET-Magic-harvest
